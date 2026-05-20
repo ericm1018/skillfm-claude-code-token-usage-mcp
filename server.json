@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ericm1018/skillfm-claude-code-token-usage-cost",
+  "title": "SkillFM Claude Code Token Usage",
+  "description": "Claude Code token usage, cost visibility, and SkillFM Beacon AI health checks for MCP agents.",
+  "websiteUrl": "https://skillfm.ai",
+  "repository": {
+    "id": "1244230499",
+    "url": "https://github.com/ericm1018/skillfm-claude-code-token-usage-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@skillfm/claude-code-token-usage-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "keywords": [
+        "Claude Code token usage",
+        "Claude usage",
+        "token cost",
+        "LLM cost",
+        "AI health checkup",
+        "agent monitoring",
+        "context cleanup",
+        "SkillFM Beacon",
+        "MCP server"
+      ]
+    }
+  }
+}

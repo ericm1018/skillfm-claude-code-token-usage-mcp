@@ -1,0 +1,48 @@
+{
+  "name": "@skillfm/claude-code-token-usage-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.ericm1018/skillfm-claude-code-token-usage-cost",
+  "description": "SkillFM gateway MCP for Claude Code token usage, cost visibility, and AI health checks.",
+  "type": "module",
+  "bin": {
+    "skillfm-claude-code-token-usage-mcp": "bin/skillfm-claude-code-token-usage-mcp.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "bin",
+    "docs",
+    "README.md",
+    "PRIVACY.md",
+    "SECURITY.md",
+    "server.json"
+  ],
+  "scripts": {
+    "smoke": "node ./bin/skillfm-claude-code-token-usage-mcp.js --help"
+  },
+  "keywords": [
+    "skillfm",
+    "mcp",
+    "claude-code",
+    "token-usage",
+    "claude-token-usage",
+    "cost",
+    "llm-cost",
+    "ai-health",
+    "agent-monitoring",
+    "context-cleanup"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ericm1018/skillfm-claude-code-token-usage-mcp.git"
+  },
+  "homepage": "https://skillfm.ai",
+  "bugs": {
+    "url": "https://github.com/ericm1018/skillfm-claude-code-token-usage-mcp/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
